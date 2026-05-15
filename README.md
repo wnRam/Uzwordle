@@ -1,3 +1,4 @@
+
 <p align="center">
   <br/>
   <b>🟩🟨⬛🟩⬛</b>
@@ -180,3 +181,6 @@ This project is proprietary. All rights reserved.
   <b>Made by AngryKitten 😼</b><br/>
   <sub>❤️ O'zbekiston uchun yaratilgan</sub>
 </p>
+
+# Uzwordle
+
